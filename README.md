@@ -8,6 +8,23 @@ Here is the brief overview of the code structure:
 - `results`: Folder to store results
 - `environment.yml`: Anaconda environment for all dependencies used (borrowed from INE-TARNet [1])
 
+**Note:This repository is shared for the reproducibility of EgoNetGNN's results. The implementation for baselines are not shared yet. We will add them in future if related works permits us to share their models publicly.**
+
+If you find this repository useful in your research, please cite:
+
+**Shishir Adhikari, Sourav Medya, and Elena Zheleva.** *Learning Exposure Mapping Functions for Inferring Heterogeneous Peer Effects.* International Conference on Learning Representations (ICLR), 2026, pp. 49057–49083. 
+
+```
+@inproceedings{adhikari-iclr26,
+title = {Learning Exposure Mapping Functions for Inferring Heterogeneous Peer Effects},
+author = {Adhikari, Shishir and Medya, Sourav and Zheleva, Elena},
+booktitle = {International Conference on Learning Representations},
+volume = {2026},
+pages = {49057--49083},
+year = {2026}
+}
+```
+
 ### Importing and activating environment
 ```
 conda env create -f environment.yml
